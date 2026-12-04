@@ -1,6 +1,6 @@
 #!/bin/bash
-set +x 
-set -e 
+set +x
+set -e
 
 mkdir -p /root/.ssh
 printf "%s" "${ssh_private_key}" > /root/.ssh/id_ed25519
@@ -16,27 +16,54 @@ EOF
 
 apt update
 apt install -y docker.io git curl
-GIT_SSH_COMMAND="ssh -i /root/.ssh/id_ed25519 -o StrictHostKeyChecking=no" git clone git@github.com:ClubCedille/k8s-cloud.git gatus
-cd gatus/scripts
+systemctl enable --now docker
+
+export GIT_SSH_COMMAND="ssh -i /root/.ssh/id_ed25519 -o StrictHostKeyChecking=no"
+
+# Reuse the existing checkout on reboot instead of failing on `git clone`.
+# A failed clone used to abort the whole startup script under `set -e`, which
+# left the Gatus container stopped after a reboot.
+if [ -d /gatus/.git ]; then
+  REPO_DIR=/gatus
+elif [ -d /root/gatus/.git ]; then
+  REPO_DIR=/root/gatus
+else
+  REPO_DIR=/gatus
+fi
+if [ -d "$REPO_DIR/.git" ]; then
+  cd "$REPO_DIR"
+  git remote set-url origin git@github.com:ClubCedille/gatus-cloud.git
+  git fetch --prune origin
+  git reset --hard origin/main
+else
+  rm -rf "$REPO_DIR"
+  git clone git@github.com:ClubCedille/gatus-cloud.git "$REPO_DIR"
+  cd "$REPO_DIR"
+fi
+cd scripts
+
 mkdir -p /var/lib/gatus && chown 65534:65534 /var/lib/gatus
 mkdir -p /etc/gatus && chown 65534:65534 /etc/gatus
 cp config.yaml /etc/gatus/config.yaml
 
 # Runtime secrets for Gatus. The committed config references the
 # DISCORD_WEBHOOK_URL variable and Gatus resolves it from its environment,
-# so the secret never lands in git.
+# so the secret never lands in git. Do not trace this block.
+set +x
 cat <<ENVEOF > /etc/gatus/gatus.env
 DISCORD_WEBHOOK_URL=${discord_webhook_url}
 ENVEOF
 chmod 600 /etc/gatus/gatus.env
+set -x
 
 cp sync-gatus-config.sh /usr/local/bin/sync-gatus-config.sh
 chmod +x /usr/local/bin/sync-gatus-config.sh
-/usr/local/bin/sync-gatus-config.sh >> /var/log/gatus-sync.log 2>&1
+/usr/local/bin/sync-gatus-config.sh >> /var/log/gatus-sync.log 2>&1 || true
 echo "*/15 * * * * /usr/local/bin/sync-gatus-config.sh >> /var/log/gatus-sync.log 2>&1" | crontab -
 
 docker build -t gatus:1.1 .
 
-
-docker run -d --name gatus -p 80:8080 --env-file /etc/gatus/gatus.env -v /etc/gatus:/config -v /var/lib/gatus:/data gatus:1.1
-
+# Recreate the container so the current config/env are applied and it comes
+# back automatically after a reboot.
+docker rm -f gatus 2>/dev/null || true
+docker run -d --name gatus --restart unless-stopped -p 80:8080 --env-file /etc/gatus/gatus.env -v /etc/gatus:/config -v /var/lib/gatus:/data gatus:1.1
