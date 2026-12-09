@@ -18,7 +18,6 @@ TCP_PORT_DEFAULT="${TCP_PORT_DEFAULT:-443}"
 
 # Kubernetes contexts to scan
 CONTEXTS=(
-cedille-k8s-cedille-sandbox-gatus
 cedille-k8s-shared-gatus
 )
 
