@@ -29,7 +29,8 @@ endpoints:
     url: "https://algoets-staging.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -39,7 +40,8 @@ endpoints:
     url: "https://algoets.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -49,7 +51,8 @@ endpoints:
     url: "https://algoets.staging.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -59,7 +62,8 @@ endpoints:
     url: "https://api.mercur.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -69,7 +73,8 @@ endpoints:
     url: "https://apt-cache.pkg.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -79,7 +84,8 @@ endpoints:
     url: "https://argocd.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -89,7 +95,8 @@ endpoints:
     url: "https://atelier.crabe.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -99,7 +106,8 @@ endpoints:
     url: "https://auth.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -109,7 +117,8 @@ endpoints:
     url: "https://blockchain.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -119,7 +128,8 @@ endpoints:
     url: "https://blockchain.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -138,7 +148,8 @@ endpoints:
     url: "https://cedille.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -148,7 +159,8 @@ endpoints:
     url: "https://cedille.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -158,7 +170,8 @@ endpoints:
     url: "https://chatwoot.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -168,7 +181,8 @@ endpoints:
     url: "https://coder.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -178,7 +192,8 @@ endpoints:
     url: "https://collabora-nextcloud.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -188,7 +203,8 @@ endpoints:
     url: "https://comets-ets.com/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -198,7 +214,8 @@ endpoints:
     url: "https://comets.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -208,7 +225,8 @@ endpoints:
     url: "https://commande.fraternitedupiranha.com/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -218,7 +236,8 @@ endpoints:
     url: "https://conjure.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -228,7 +247,8 @@ endpoints:
     url: "https://coroot.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -238,7 +258,8 @@ endpoints:
     url: "https://crabe.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -248,7 +269,8 @@ endpoints:
     url: "https://ctfd.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -258,7 +280,8 @@ endpoints:
     url: "https://dependency-track.etsmtl.club/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -268,7 +291,8 @@ endpoints:
     url: "https://dev.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -278,7 +302,8 @@ endpoints:
     url: "https://dify.etsmtl.club/console/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -288,7 +313,8 @@ endpoints:
     url: "https://dnf-cache.pkg.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -298,7 +324,8 @@ endpoints:
     url: "https://dronolab.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -308,7 +335,8 @@ endpoints:
     url: "https://esports.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -318,7 +346,8 @@ endpoints:
     url: "https://etshub.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -328,7 +357,8 @@ endpoints:
     url: "https://etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -338,7 +368,8 @@ endpoints:
     url: "https://events.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -348,7 +379,8 @@ endpoints:
     url: "https://evovelo.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -358,7 +390,8 @@ endpoints:
     url: "https://evovelo.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -368,7 +401,8 @@ endpoints:
     url: "https://external.auth.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -378,7 +412,8 @@ endpoints:
     url: "https://exutoire.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -388,7 +423,8 @@ endpoints:
     url: "https://exutoire.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -398,7 +434,8 @@ endpoints:
     url: "https://forom.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -408,7 +445,8 @@ endpoints:
     url: "https://forom.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -418,7 +456,8 @@ endpoints:
     url: "https://freebsd-cache.pkg.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -428,7 +467,8 @@ endpoints:
     url: "https://gdg.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -438,7 +478,8 @@ endpoints:
     url: "https://genesis.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -448,7 +489,8 @@ endpoints:
     url: "https://git.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -458,7 +500,8 @@ endpoints:
     url: "https://grafana.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -468,7 +511,8 @@ endpoints:
     url: "https://grafana.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -478,7 +522,8 @@ endpoints:
     url: "https://grandmaster.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -488,7 +533,8 @@ endpoints:
     url: "https://grav-smoke-test.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -498,7 +544,8 @@ endpoints:
     url: "https://habitek.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -508,7 +555,8 @@ endpoints:
     url: "https://helm.byzantium.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -518,7 +566,8 @@ endpoints:
     url: "https://hookshot.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -528,7 +577,8 @@ endpoints:
     url: "https://influxdb.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -538,7 +588,8 @@ endpoints:
     url: "https://ing101.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -548,7 +599,8 @@ endpoints:
     url: "https://ingenieuses.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -558,7 +610,8 @@ endpoints:
     url: "https://integrale.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -568,7 +621,8 @@ endpoints:
     url: "https://inventaire.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -578,7 +632,8 @@ endpoints:
     url: "https://inventree.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -588,7 +643,8 @@ endpoints:
     url: "https://lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -598,7 +654,8 @@ endpoints:
     url: "https://littlelink.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -608,7 +665,8 @@ endpoints:
     url: "https://loki.etsmtl.club/loki/api/v1/push"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -618,7 +676,8 @@ endpoints:
     url: "https://maintenance.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -628,7 +687,8 @@ endpoints:
     url: "https://markets.algoets.ca/verification"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -638,7 +698,8 @@ endpoints:
     url: "https://markets.dev.cedille.club/verification"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -648,7 +709,8 @@ endpoints:
     url: "https://markets.prodv2.cedille.club/verification"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -658,7 +720,8 @@ endpoints:
     url: "https://matchzy.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -668,7 +731,8 @@ endpoints:
     url: "https://matomo.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -678,7 +742,8 @@ endpoints:
     url: "https://matrix-rtc.etsmtl.club/livekit/jwt/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -688,7 +753,8 @@ endpoints:
     url: "https://mdp.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -698,7 +764,8 @@ endpoints:
     url: "https://mercur.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -708,7 +775,8 @@ endpoints:
     url: "https://mimir.etsmtl.club/api/v1/push"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -718,7 +786,8 @@ endpoints:
     url: "https://mirror.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -728,7 +797,8 @@ endpoints:
     url: "https://netbox.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -738,7 +808,8 @@ endpoints:
     url: "https://next.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -748,7 +819,8 @@ endpoints:
     url: "https://nextcloud.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -758,7 +830,8 @@ endpoints:
     url: "https://nix-cache.pkg.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -768,7 +841,8 @@ endpoints:
     url: "https://nodered-summercamp2026.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -778,7 +852,8 @@ endpoints:
     url: "https://pacman-cache.pkg.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -788,7 +863,8 @@ endpoints:
     url: "https://penpot.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -798,7 +874,8 @@ endpoints:
     url: "https://planifets.clubapplets.ca/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -808,7 +885,8 @@ endpoints:
     url: "https://planifets.dev.cedille.club/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -818,7 +896,8 @@ endpoints:
     url: "https://planifets.prodv2.cedille.club/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -828,7 +907,8 @@ endpoints:
     url: "https://planifets.staging.cedille.club/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -838,7 +918,8 @@ endpoints:
     url: "https://planka.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -848,7 +929,8 @@ endpoints:
     url: "https://policy-reporter.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -858,7 +940,8 @@ endpoints:
     url: "https://preci-archive.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -868,7 +951,8 @@ endpoints:
     url: "https://preci-pages.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -878,7 +962,8 @@ endpoints:
     url: "https://preci.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -888,7 +973,8 @@ endpoints:
     url: "https://pwd.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -898,7 +984,8 @@ endpoints:
     url: "https://raconteurs.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -908,7 +995,8 @@ endpoints:
     url: "https://rag.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -918,7 +1006,8 @@ endpoints:
     url: "https://remboursements.dciets.com/api"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -928,7 +1017,8 @@ endpoints:
     url: "https://s3.algoets.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -938,7 +1028,8 @@ endpoints:
     url: "https://s3.capra.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -948,7 +1039,8 @@ endpoints:
     url: "https://s3.chinook.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -958,7 +1050,8 @@ endpoints:
     url: "https://s3.conjure.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -968,7 +1061,8 @@ endpoints:
     url: "https://s3.dci.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -978,7 +1072,8 @@ endpoints:
     url: "https://s3.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -988,7 +1083,8 @@ endpoints:
     url: "https://s3.integrale.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -998,7 +1094,8 @@ endpoints:
     url: "https://s3.jdgets.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1008,7 +1105,8 @@ endpoints:
     url: "https://s3.piranha.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1018,7 +1116,8 @@ endpoints:
     url: "https://saveursdegenie.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1028,7 +1127,8 @@ endpoints:
     url: "https://schema.k8s.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1038,7 +1138,8 @@ endpoints:
     url: "https://scm.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1048,7 +1149,8 @@ endpoints:
     url: "https://sonarqube.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1058,7 +1160,8 @@ endpoints:
     url: "https://staging.atelier.crabe.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1068,7 +1171,8 @@ endpoints:
     url: "https://summercamp.dciets.com/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1078,7 +1182,8 @@ endpoints:
     url: "https://summercamp2026.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1106,7 +1211,8 @@ endpoints:
     url: "https://synapse-admin.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1116,7 +1222,8 @@ endpoints:
     url: "https://synapsets.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1126,7 +1233,8 @@ endpoints:
     url: "https://ticker.algoets.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1145,7 +1253,8 @@ endpoints:
     url: "https://vault.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1155,7 +1264,8 @@ endpoints:
     url: "https://vaultwarden.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1165,7 +1275,8 @@ endpoints:
     url: "https://wiki.capra.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1175,7 +1286,8 @@ endpoints:
     url: "https://wiki.capra.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1185,7 +1297,8 @@ endpoints:
     url: "https://wiki.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1195,7 +1308,8 @@ endpoints:
     url: "https://wiki.chinook.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1205,7 +1319,8 @@ endpoints:
     url: "https://wiki.conjure.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1215,7 +1330,8 @@ endpoints:
     url: "https://wiki.dci.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1225,7 +1341,8 @@ endpoints:
     url: "https://wiki.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1235,7 +1352,8 @@ endpoints:
     url: "https://wiki.integrale.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1245,7 +1363,8 @@ endpoints:
     url: "https://wiki.jdgets.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1255,7 +1374,8 @@ endpoints:
     url: "https://wiki.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1265,7 +1385,8 @@ endpoints:
     url: "https://wiki.piranha.etsmtl.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1275,7 +1396,8 @@ endpoints:
     url: "https://wiki.sonia.etsmtl.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1285,7 +1407,8 @@ endpoints:
     url: "https://wiki.synapsets.prodv2.cedille.club/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1295,7 +1418,8 @@ endpoints:
     url: "https://www.ingenieuses.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord
@@ -1305,7 +1429,8 @@ endpoints:
     url: "https://xibo.lanets.ca/"
     interval: 5m
     conditions:
-      - "[STATUS] == 200"
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > 48h"
     alerts:
       - type: discord

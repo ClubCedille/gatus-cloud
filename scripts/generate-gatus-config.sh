@@ -207,7 +207,11 @@ EOF
     url: "${PROTO}://${HOST}${PATH_VAL}"
     interval: ${CHECK_INTERVAL}
     conditions:
-      - "[STATUS] == 200"
+      # Any HTTP response below 5xx means the service is reachable. 401/403
+      # (auth), 404 (no root page) and 3xx redirects are healthy; 0 (connection
+      # failure) and 5xx (upstream failure) are not.
+      - "[STATUS] > 0"
+      - "[STATUS] < 500"
       - "[CERTIFICATE_EXPIRATION] > ${CERTIFICATE_EXPIRATION_THRESHOLD}"
     alerts:
       - type: discord
